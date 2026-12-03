@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<defs><linearGradient id="gv" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#4F46E5"/><stop offset="100%" stop-color="#8B5CF6"/>
+</linearGradient></defs>
+<path d="M 32.00,27.41 L 32.00,11.75" stroke="#111827" stroke-width="2.15" stroke-linecap="round" opacity="0.95"/>
+<circle cx="32.00" cy="11.75" r="3.26" fill="none" stroke="#4F46E5" stroke-width="2.15"/>
+<path d="M 36.37,30.58 L 53.06,25.16" stroke="#111827" stroke-width="2.15" stroke-linecap="round" opacity="0.95"/>
+<rect x="49.64" y="21.74" width="6.83" height="6.83" rx="1.71" fill="none" stroke="#4F46E5" stroke-width="2.15"/>
+<path d="M 34.70,35.71 L 42.32,46.20" stroke="#111827" stroke-width="2.15" stroke-linecap="round" opacity="0.95"/>
+<circle cx="42.32" cy="46.20" r="3.26" fill="none" stroke="#4F46E5" stroke-width="2.15"/>
+<path d="M 29.30,35.71 L 18.99,49.91" stroke="#111827" stroke-width="2.15" stroke-linecap="round" opacity="0.95"/>
+<circle cx="18.99" cy="49.91" r="3.26" fill="none" stroke="#4F46E5" stroke-width="2.15"/>
+<path d="M 27.63,30.58 L 15.31,26.58" stroke="#111827" stroke-width="2.15" stroke-linecap="round" opacity="0.95"/>
+<circle cx="15.31" cy="26.58" r="3.26" fill="none" stroke="#4F46E5" stroke-width="2.15"/>
+<circle cx="32" cy="32" r="4.838400000000001" fill="url(#gv)"/>
+</svg>
