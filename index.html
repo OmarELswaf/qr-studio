@@ -3,12 +3,37 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>QR Studio — Standalone QR Code Generator</title>
-    <meta name="description" content="Generate, customize, preview and export high-quality QR codes. Runs entirely in your browser." />
+    <title>WASLA — Your World. One Scan.</title>
+    <meta name="description" content="WASLA — your world, one scan. QR-powered digital identity and premium QR generator." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#4F46E5" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      try {
+        var __tq = new URLSearchParams(location.search).get('theme');
+        var __dark = __tq ? __tq === 'dark' : localStorage.getItem('qr-theme') === 'dark';
+        if (__dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="WASLA" />
     <script type="module" crossorigin src="./index.js"></script>
+    <link rel="modulepreload" crossorigin href="./chunk-rolldown-runtime.js">
+    <link rel="modulepreload" crossorigin href="./chunk-react.js">
+    <link rel="modulepreload" crossorigin href="./chunk-qr.js">
+    <link rel="stylesheet" href="./fonts-inter.css">
+    <link rel="stylesheet" href="./fonts-alexandria.css">
     <link rel="stylesheet" crossorigin href="./index.css">
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && location.protocol === 'https:') {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {})
+        })
+      }
+    </script>
   </body>
 </html>
